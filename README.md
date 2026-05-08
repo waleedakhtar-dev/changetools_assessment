@@ -4,7 +4,7 @@ ChangeTools is an AI-powered change management assistant that processes uploaded
 
 ## Live Demo
 
-[View deployed demo](https://changetools.vercel.app)
+[View deployed demo](https://changetools-assessment.vercel.app)
 
 ## Features
 
